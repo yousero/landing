@@ -85,17 +85,18 @@ section {
 
 .btn {
   padding: 8px 16px;
-  border: 1px solid #f3f3f3;
   line-height: 2;
   font-size: 24px;
+  background-color: rgb(216, 243, 213);
+  border: 1px solid #f3f3f3;
   border-radius: 6px;
+  color: #033003;
   cursor: pointer;
   transition: background-color 200ms ease-in-out;
 }
 
 .btn:hover {
-  background-color: #3c3c3c;
-  color: #f3f3f3;
+  background-color: rgb(243, 213, 213);
 }
 
 .contact-us {
